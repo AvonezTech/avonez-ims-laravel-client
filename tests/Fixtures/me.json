@@ -1,0 +1,54 @@
+{
+    "data": {
+        "organization": {
+            "id": 1,
+            "name": "Avonez Technology",
+            "slug": "avonez-technology",
+            "type": "first_party",
+            "status": "active"
+        },
+        "branch": null,
+        "acting_user": {
+            "id": 1,
+            "avonez_id": 1,
+            "name": "John Doe"
+        },
+        "api_key": {
+            "id": 1,
+            "name": "Test bridge",
+            "hint": "ims_redacted…",
+            "last_used_at": "2026-12-09T18:15:41+00:00",
+            "expires_at": null
+        },
+        "currencies": {
+            "default": "USD",
+            "enabled": [
+                "USD"
+            ]
+        },
+        "features": {
+            "multi-branch": true,
+            "branch-transfers": true,
+            "inventory-locations": true,
+            "manufacturing": true,
+            "business-reports": true,
+            "report-export": true,
+            "printing": true,
+            "barcodes": true,
+            "stock-take": true,
+            "low-stock-alerts": true,
+            "taxes-discounts": true,
+            "bundles": true,
+            "api": true,
+            "branches": true,
+            "users": true,
+            "products": true,
+            "print-stations": true,
+            "warehouses": true,
+            "sales": true,
+            "purchases": true,
+            "prints": true,
+            "report-exports": true
+        }
+    }
+}

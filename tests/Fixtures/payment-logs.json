@@ -1,0 +1,56 @@
+{
+    "data": [
+        {
+            "id": 7781,
+            "payment_id": 1204,
+            "action": "status-changed",
+            "description": "Status changed from pending to completed.",
+            "previous_amount": "300.00",
+            "updated_amount": "300.00",
+            "previous_status": "pending",
+            "updated_status": "completed",
+            "changes": {
+                "status": {
+                    "from": "pending",
+                    "to": "completed"
+                }
+            },
+            "user_id": 3,
+            "organization_id": 1,
+            "branch_id": 2,
+            "created_at": "2026-12-08T14:30:00+00:00",
+            "updated_at": "2026-12-08T14:30:00+00:00"
+        },
+        {
+            "id": 7780,
+            "payment_id": 1204,
+            "action": "recorded",
+            "description": "Payment of 300.00 NPR recorded by card.",
+            "previous_amount": null,
+            "updated_amount": "300.00",
+            "previous_status": null,
+            "updated_status": "pending",
+            "changes": null,
+            "user_id": 3,
+            "organization_id": 1,
+            "branch_id": 2,
+            "created_at": "2026-12-08T14:05:00+00:00",
+            "updated_at": "2026-12-08T14:05:00+00:00"
+        }
+    ],
+    "links": {
+        "first": "https://ims.example.com/api/v1/payments/1204/logs?page=1",
+        "last": "https://ims.example.com/api/v1/payments/1204/logs?page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "path": "https://ims.example.com/api/v1/payments/1204/logs",
+        "per_page": 25,
+        "to": 2,
+        "total": 2
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "data": [
+        {
+            "id": 5,
+            "code": "DISC-0005",
+            "name": "New year 10%",
+            "description": "Ten per cent off everything.",
+            "application": "code",
+            "value_type": "percent",
+            "percent_value": "10.0000",
+            "is_exclusive": false,
+            "valid_from": "2026-12-25T00:00:00+00:00",
+            "valid_until": "2027-01-07T23:59:59+00:00",
+            "max_uses": 500,
+            "max_uses_per_customer": 1,
+            "order": 1,
+            "is_active": true,
+            "rules": [],
+            "customer_ids": [],
+            "attachments": [
+                {
+                    "type": "category",
+                    "id": 4
+                }
+            ],
+            "redemptions_count": 37,
+            "organization_id": 1,
+            "branch_id": null,
+            "created_at": "2026-11-02T09:14:00+00:00",
+            "updated_at": "2026-12-01T11:40:00+00:00",
+            "deleted_at": null
+        }
+    ],
+    "links": {
+        "first": "https://ims.example.com/api/v1/discounts?page=1",
+        "last": "https://ims.example.com/api/v1/discounts?page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "path": "https://ims.example.com/api/v1/discounts",
+        "per_page": 25,
+        "to": 1,
+        "total": 1
+    }
+}

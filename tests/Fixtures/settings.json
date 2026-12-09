@@ -1,0 +1,472 @@
+{
+    "data": [
+        {
+            "group": "currency",
+            "label": "Currency",
+            "description": "Which currencies may be used, and which one the counter opens on.",
+            "scope": "branch",
+            "settings": [
+                {
+                    "key": "currencies",
+                    "label": "Currencies in use",
+                    "description": "Only these are offered when a price, a sale or a purchase is recorded.",
+                    "type": "array",
+                    "value": [
+                        "USD"
+                    ],
+                    "scope": null,
+                    "options": {
+                        "XUA": "XUA: ADB Unit of Account (XUA)",
+                        "AFN": "AFN: Afghani (؋)",
+                        "DZD": "DZD: Algerian Dinar (دج)",
+                        "XAD": "XAD: Arab Accounting Dinar (XAD)",
+                        "ARS": "ARS: Argentine Peso ($)",
+                        "AMD": "AMD: Armenian Dram (֏)",
+                        "AWG": "AWG: Aruban Florin (ƒ)",
+                        "AUD": "AUD: Australian Dollar ($)",
+                        "AZN": "AZN: Azerbaijan Manat (₼)",
+                        "BSD": "BSD: Bahamian Dollar ($)",
+                        "BHD": "BHD: Bahraini Dinar (.د.ب)",
+                        "THB": "THB: Baht (฿)",
+                        "PAB": "PAB: Balboa (B/.)",
+                        "BBD": "BBD: Barbados Dollar ($)",
+                        "BYN": "BYN: Belarusian Ruble (Br)",
+                        "BZD": "BZD: Belize Dollar ($)",
+                        "BMD": "BMD: Bermudian Dollar ($)",
+                        "VED": "VED: Bolívar Soberano (Bs.)",
+                        "VES": "VES: Bolívar Soberano_Old (Bs.)",
+                        "BOB": "BOB: Boliviano (Bs)",
+                        "XBA": "XBA: Bond Markets Unit European Composite Unit (EURCO) (XBA)",
+                        "XBB": "XBB: Bond Markets Unit European Monetary Unit (E.M.U.-6) (XBB)",
+                        "XBD": "XBD: Bond Markets Unit European Unit of Account 17 (E.U.A.-17) (XBD)",
+                        "XBC": "XBC: Bond Markets Unit European Unit of Account 9 (E.U.A.-9) (XBC)",
+                        "BRL": "BRL: Brazilian Real (R$)",
+                        "BND": "BND: Brunei Dollar (B$)",
+                        "BIF": "BIF: Burundi Franc (FBu)",
+                        "XOF": "XOF: CFA Franc BCEAO (XOF)",
+                        "XAF": "XAF: CFA Franc BEAC (XAF)",
+                        "XPF": "XPF: CFP Franc (XPF)",
+                        "CVE": "CVE: Cabo Verde Escudo ($)",
+                        "CAD": "CAD: Canadian Dollar ($)",
+                        "XCG": "XCG: Caribbean Guilder (Cg)",
+                        "KYD": "KYD: Cayman Islands Dollar ($)",
+                        "CLP": "CLP: Chilean Peso ($)",
+                        "XTS": "XTS: Codes specifically reserved for testing purposes (XTS)",
+                        "COP": "COP: Colombian Peso ($)",
+                        "KMF": "KMF: Comorian Franc  (CF)",
+                        "CDF": "CDF: Congolese Franc (FC)",
+                        "BAM": "BAM: Convertible Mark (KM)",
+                        "NIO": "NIO: Cordoba Oro (C$)",
+                        "CRC": "CRC: Costa Rican Colon (₡)",
+                        "CUP": "CUP: Cuban Peso ($)",
+                        "CZK": "CZK: Czech Koruna (Kč)",
+                        "GMD": "GMD: Dalasi (D)",
+                        "DKK": "DKK: Danish Krone (Kr.)",
+                        "MKD": "MKD: Denar (Ден)",
+                        "DJF": "DJF: Djibouti Franc (Fdj)",
+                        "STN": "STN: Dobra (Db)",
+                        "DOP": "DOP: Dominican Peso ($)",
+                        "VND": "VND: Dong (₫)",
+                        "XCD": "XCD: East Caribbean Dollar ($)",
+                        "EGP": "EGP: Egyptian Pound (.ج.م)",
+                        "SVC": "SVC: El Salvador Colon (SVC)",
+                        "ETB": "ETB: Ethiopian Birr (ብር)",
+                        "EUR": "EUR: Euro (€)",
+                        "FKP": "FKP: Falkland Islands Pound (£)",
+                        "FJD": "FJD: Fiji Dollar ($)",
+                        "HUF": "HUF: Forint (Ft)",
+                        "GHS": "GHS: Ghana Cedi (₵)",
+                        "GIP": "GIP: Gibraltar Pound (£)",
+                        "XAU": "XAU: Gold (XAU)",
+                        "HTG": "HTG: Gourde (G)",
+                        "PYG": "PYG: Guarani (₲)",
+                        "GNF": "GNF: Guinean Franc (FG)",
+                        "GYD": "GYD: Guyana Dollar ($)",
+                        "HKD": "HKD: Hong Kong Dollar ($)",
+                        "UAH": "UAH: Hryvnia (₴)",
+                        "ISK": "ISK: Iceland Krona (kr)",
+                        "INR": "INR: Indian Rupee (₹)",
+                        "IRR": "IRR: Iranian Rial (﷼)",
+                        "IQD": "IQD: Iraqi Dinar (.د.ع)",
+                        "JMD": "JMD: Jamaican Dollar ($)",
+                        "JOD": "JOD: Jordanian Dinar (د.ا)",
+                        "KES": "KES: Kenyan Shilling (KSh)",
+                        "PGK": "PGK: Kina (K)",
+                        "KWD": "KWD: Kuwaiti Dinar (د.ك)",
+                        "AOA": "AOA: Kwanza (Kz)",
+                        "MMK": "MMK: Kyat (Ks.)",
+                        "LAK": "LAK: Lao Kip (₭)",
+                        "GEL": "GEL: Lari (₾)",
+                        "LBP": "LBP: Lebanese Pound (.ل.ل)",
+                        "ALL": "ALL: Lek (L)",
+                        "HNL": "HNL: Lempira (L)",
+                        "SLE": "SLE: Leone (Le)",
+                        "LRD": "LRD: Liberian Dollar ($)",
+                        "LYD": "LYD: Libyan Dinar (LD)",
+                        "SZL": "SZL: Lilangeni (L)",
+                        "LSL": "LSL: Loti (L)",
+                        "MGA": "MGA: Malagasy Ariary (Ar)",
+                        "MWK": "MWK: Malawi Kwacha (K)",
+                        "MYR": "MYR: Malaysian Ringgit (RM)",
+                        "MUR": "MUR: Mauritius Rupee (Re)",
+                        "MXN": "MXN: Mexican Peso ($)",
+                        "MXV": "MXV: Mexican Unidad de Inversion (UDI) (MXV)",
+                        "MDL": "MDL: Moldovan Leu (L)",
+                        "MAD": "MAD: Moroccan Dirham (.د.م)",
+                        "MZN": "MZN: Mozambique Metical (MT)",
+                        "BOV": "BOV: Mvdol (BOV)",
+                        "NGN": "NGN: Naira (₦)",
+                        "ERN": "ERN: Nakfa (ERN)",
+                        "NAD": "NAD: Namibia Dollar ($)",
+                        "NPR": "NPR: Nepalese Rupee (रु)",
+                        "ILS": "ILS: New Israeli Sheqel (₪)",
+                        "TWD": "TWD: New Taiwan Dollar (NT$)",
+                        "NZD": "NZD: New Zealand Dollar ($)",
+                        "BTN": "BTN: Ngultrum (Nu.)",
+                        "KPW": "KPW: North Korean Won (₩)",
+                        "NOK": "NOK: Norwegian Krone (kr)",
+                        "MRU": "MRU: Ouguiya (UM)",
+                        "TOP": "TOP: Pa’anga (T$)",
+                        "PKR": "PKR: Pakistan Rupee (Rs.)",
+                        "XPD": "XPD: Palladium (XPD)",
+                        "MOP": "MOP: Pataca ($)",
+                        "UYU": "UYU: Peso Uruguayo ($)",
+                        "PHP": "PHP: Philippine Peso (₱)",
+                        "XPT": "XPT: Platinum (XPT)",
+                        "GBP": "GBP: Pound Sterling (£)",
+                        "BWP": "BWP: Pula (P)",
+                        "QAR": "QAR: Qatari Rial (.ر.ق)",
+                        "GTQ": "GTQ: Quetzal (Q)",
+                        "ZAR": "ZAR: Rand (R)",
+                        "OMR": "OMR: Rial Omani (.ر.ع)",
+                        "KHR": "KHR: Riel (៛)",
+                        "RON": "RON: Romanian Leu (RON)",
+                        "MVR": "MVR: Rufiyaa (ރ)",
+                        "IDR": "IDR: Rupiah (Rp)",
+                        "RUB": "RUB: Russian Ruble (₽)",
+                        "RWF": "RWF: Rwanda Franc (FRw)",
+                        "XDR": "XDR: SDR (Special Drawing Right) (XDR)",
+                        "SHP": "SHP: Saint Helena Pound (£)",
+                        "SAR": "SAR: Saudi Riyal (.ر.س)",
+                        "RSD": "RSD: Serbian Dinar (DIN)",
+                        "SCR": "SCR: Seychelles Rupee (Re)",
+                        "XAG": "XAG: Silver (XAG)",
+                        "SGD": "SGD: Singapore Dollar ($)",
+                        "PEN": "PEN: Sol (PEN)",
+                        "SBD": "SBD: Solomon Islands Dollar ($)",
+                        "KGS": "KGS: Som (сом)",
+                        "SOS": "SOS: Somali Shilling (Sh.So)",
+                        "TJS": "TJS: Somoni (SM)",
+                        "SSP": "SSP: South Sudanese Pound (£)",
+                        "LKR": "LKR: Sri Lanka Rupee (Re)",
+                        "XSU": "XSU: Sucre (XSU)",
+                        "SDG": "SDG: Sudanese Pound (LS)",
+                        "SRD": "SRD: Surinam Dollar ($)",
+                        "SEK": "SEK: Swedish Krona (kr)",
+                        "CHF": "CHF: Swiss Franc (fr.)",
+                        "SYP": "SYP: Syrian Pound (LS)",
+                        "BDT": "BDT: Taka (৳)",
+                        "WST": "WST: Tala ($)",
+                        "TZS": "TZS: Tanzanian Shilling (TSh)",
+                        "KZT": "KZT: Tenge (₸)",
+                        "XXX": "XXX: The codes assigned for transactions where no currency is involved (XXX)",
+                        "TTD": "TTD: Trinidad and Tobago Dollar ($)",
+                        "MNT": "MNT: Tugrik (₮)",
+                        "TND": "TND: Tunisian Dinar (د.ت)",
+                        "TRY": "TRY: Turkish Lira (₺)",
+                        "TMT": "TMT: Turkmenistan New Manat (m)",
+                        "AED": "AED: UAE Dirham (.د.إ)",
+                        "USD": "USD: US Dollar ($)",
+                        "USN": "USN: US Dollar (Next day) ($)",
+                        "UGX": "UGX: Uganda Shilling (USh)",
+                        "UYW": "UYW: Unidad Previsional (UYW)",
+                        "CLF": "CLF: Unidad de Fomento (CLF)",
+                        "COU": "COU: Unidad de Valor Real (COU)",
+                        "UYI": "UYI: Uruguay Peso en Unidades Indexadas (UI) ($)",
+                        "UZS": "UZS: Uzbekistan Sum (UZS)",
+                        "VUV": "VUV: Vatu (VT)",
+                        "CHE": "CHE: WIR Euro (CHE)",
+                        "CHW": "CHW: WIR Franc (CHW)",
+                        "KRW": "KRW: Won (₩)",
+                        "YER": "YER: Yemeni Rial (.ر.ي)",
+                        "JPY": "JPY: Yen (¥)",
+                        "CNY": "CNY: Yuan Renminbi (¥)",
+                        "ZMW": "ZMW: Zambian Kwacha (K)",
+                        "ZWG": "ZWG: Zimbabwe Gold (ZiG)",
+                        "PLN": "PLN: Zloty (zł)",
+                        "BGN": "BGN: Bulgarian Lev (Лв)",
+                        "HRK": "HRK: Kuna (kn)",
+                        "SLL": "SLL: Leone_Old (Le)",
+                        "ANG": "ANG: Netherlands Antillean Guilder (NAƒ)",
+                        "CUC": "CUC: Peso Convertible (CUC)",
+                        "ZWL": "ZWL: Zimbabwe Dollar ($)"
+                    }
+                },
+                {
+                    "key": "default_currency",
+                    "label": "Default currency",
+                    "description": "What a new sale or purchase opens on. It has to be one of the currencies in use.",
+                    "type": "string",
+                    "value": "USD",
+                    "scope": null,
+                    "options": {
+                        "USD": "USD: US Dollar ($)"
+                    }
+                }
+            ]
+        },
+        {
+            "group": "inventory",
+            "label": "Inventory",
+            "description": "How batches are labelled, and how early the counter is warned that stock is going off.",
+            "scope": "branch",
+            "settings": [
+                {
+                    "key": "internal_identifier_prefix",
+                    "label": "Batch code prefix",
+                    "description": "Every batch code starts with this. Codes already issued keep the prefix they were given.",
+                    "type": "string",
+                    "value": "AVON",
+                    "scope": null,
+                    "options": null
+                },
+                {
+                    "key": "expiry_warning_days",
+                    "label": "Warn this many days before expiry",
+                    "description": "A batch is flagged this many days before it goes off, on the stock screens and in the alerts widget.",
+                    "type": "integer",
+                    "value": 7,
+                    "scope": null,
+                    "options": null
+                }
+            ]
+        },
+        {
+            "group": "printing",
+            "label": "Printing",
+            "description": "Which printer and which layout a sale and a purchase come out on at this branch.",
+            "scope": "branch",
+            "settings": [
+                {
+                    "key": "sale_station",
+                    "label": "Sale: print station",
+                    "description": "The paired print server a sale estimate goes to. Empty means whichever station is paired here.",
+                    "type": "integer",
+                    "value": null,
+                    "scope": null,
+                    "options": []
+                },
+                {
+                    "key": "sale_printer",
+                    "label": "Sale: printer",
+                    "description": "The printer on that station. Empty means the printer holding the layout's role.",
+                    "type": "string",
+                    "value": null,
+                    "scope": null,
+                    "options": null
+                },
+                {
+                    "key": "sale_template",
+                    "label": "Sale: layout",
+                    "description": "What a sale estimate is drawn on. Empty leaves it to whoever is printing.",
+                    "type": "string",
+                    "value": null,
+                    "scope": null,
+                    "options": {
+                        "pos/estimate": "Estimate on the receipt roll",
+                        "a4/estimate": "Estimate on A4"
+                    }
+                },
+                {
+                    "key": "sale_copies",
+                    "label": "Sale: copies",
+                    "description": "How many copies a sale estimate prints, between 1 and 99. Empty leaves it to whoever is printing.",
+                    "type": "integer",
+                    "value": null,
+                    "scope": null,
+                    "options": null
+                },
+                {
+                    "key": "purchase_station",
+                    "label": "Purchase: print station",
+                    "description": "The paired print server a purchase goes to. Empty means whichever station is paired here.",
+                    "type": "integer",
+                    "value": null,
+                    "scope": null,
+                    "options": []
+                },
+                {
+                    "key": "purchase_printer",
+                    "label": "Purchase: printer",
+                    "description": "The printer on that station. Empty means the printer holding the layout's role.",
+                    "type": "string",
+                    "value": null,
+                    "scope": null,
+                    "options": null
+                },
+                {
+                    "key": "purchase_template",
+                    "label": "Purchase: layout",
+                    "description": "What a purchase is drawn on. Empty leaves it to whoever is printing.",
+                    "type": "string",
+                    "value": null,
+                    "scope": null,
+                    "options": {
+                        "pos/purchase": "Purchase on the receipt roll",
+                        "a4/purchase": "Purchase order on A4"
+                    }
+                },
+                {
+                    "key": "purchase_copies",
+                    "label": "Purchase: copies",
+                    "description": "How many copies a purchase prints, between 1 and 99. Empty leaves it to whoever is printing.",
+                    "type": "integer",
+                    "value": null,
+                    "scope": null,
+                    "options": null
+                },
+                {
+                    "key": "business_tax_id",
+                    "label": "Tax registration number",
+                    "description": "Printed at the head of every estimate and purchase, under the business address.",
+                    "type": "string",
+                    "value": null,
+                    "scope": null,
+                    "options": null
+                },
+                {
+                    "key": "estimate_terms",
+                    "label": "Terms printed on an estimate",
+                    "description": "One line each, printed at the foot of an estimate. Press enter between lines.",
+                    "type": "array",
+                    "value": [
+                        "Goods once sold are not returnable.",
+                        "This is an estimate and not a tax invoice."
+                    ],
+                    "scope": null,
+                    "options": null
+                }
+            ]
+        },
+        {
+            "group": "catalog",
+            "label": "Catalogue",
+            "description": "Whether the organisation keeps one catalogue, or each branch keeps its own.",
+            "scope": "organization",
+            "settings": [
+                {
+                    "key": "categories_managed_at",
+                    "label": "Categories are kept by",
+                    "description": "Changing this does not move what already exists; it decides where the next one is filed.",
+                    "type": "string",
+                    "value": "branch",
+                    "scope": null,
+                    "options": {
+                        "organization": "The organisation — shared by every branch",
+                        "branch": "Each branch — its own, and only its own"
+                    }
+                },
+                {
+                    "key": "brands_managed_at",
+                    "label": "Brands are kept by",
+                    "description": "Changing this does not move what already exists; it decides where the next one is filed.",
+                    "type": "string",
+                    "value": "branch",
+                    "scope": null,
+                    "options": {
+                        "organization": "The organisation — shared by every branch",
+                        "branch": "Each branch — its own, and only its own"
+                    }
+                },
+                {
+                    "key": "products_managed_at",
+                    "label": "Products are kept by",
+                    "description": "A product kept by the organisation is sold from every branch, out of whatever stock that branch holds.",
+                    "type": "string",
+                    "value": "branch",
+                    "scope": null,
+                    "options": {
+                        "organization": "The organisation — shared by every branch",
+                        "branch": "Each branch — its own, and only its own"
+                    }
+                },
+                {
+                    "key": "suppliers_managed_at",
+                    "label": "Suppliers are kept by",
+                    "description": "A supplier kept by the organisation can be bought from by every branch.",
+                    "type": "string",
+                    "value": "branch",
+                    "scope": null,
+                    "options": {
+                        "organization": "The organisation — shared by every branch",
+                        "branch": "Each branch — its own, and only its own"
+                    }
+                }
+            ]
+        },
+        {
+            "group": "personal_preference",
+            "label": "Printing and preferences",
+            "description": "How your own estimates come out of the printer.",
+            "scope": "personal",
+            "settings": [
+                {
+                    "key": "print_paper_stock",
+                    "label": "Paper a document is printed on",
+                    "description": "What the print dialogue opens on. It can still be changed for a single estimate.",
+                    "type": "string",
+                    "value": "continuous",
+                    "scope": null,
+                    "options": {
+                        "continuous": "Receipt roll",
+                        "sheet": "Sheet"
+                    }
+                },
+                {
+                    "key": "print_copies",
+                    "label": "Copies printed",
+                    "description": "How many copies the print dialogue opens on, between 1 and 9.",
+                    "type": "integer",
+                    "value": 1,
+                    "scope": null,
+                    "options": null
+                },
+                {
+                    "key": "print_preview_first",
+                    "label": "Show it on screen before printing",
+                    "description": "Opens the document as an image first, so it can be checked before paper is used.",
+                    "type": "boolean",
+                    "value": false,
+                    "scope": null,
+                    "options": null
+                }
+            ]
+        },
+        {
+            "group": "platform",
+            "label": "Platform",
+            "description": "Defaults every organisation on this installation starts from.",
+            "scope": "global",
+            "settings": [
+                {
+                    "key": "support_email",
+                    "label": "Support email",
+                    "description": "Where an operator is told to write when something goes wrong.",
+                    "type": "string",
+                    "value": null,
+                    "scope": null,
+                    "options": null
+                },
+                {
+                    "key": "estimate_footer_note",
+                    "label": "Note printed at the foot of an estimate",
+                    "description": "Printed on every sale and purchase estimate, on the roll and on A4.",
+                    "type": "string",
+                    "value": "This is an estimate and not a tax invoice.",
+                    "scope": null,
+                    "options": null
+                }
+            ]
+        }
+    ]
+}

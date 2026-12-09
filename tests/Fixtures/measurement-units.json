@@ -1,0 +1,104 @@
+{
+    "data": {
+        "weight": [
+            {
+                "code": "weight-kg",
+                "name": "Kilogram",
+                "symbol": "kg",
+                "is_base": true
+            },
+            {
+                "code": "weight-gm",
+                "name": "Gram",
+                "symbol": "gm",
+                "is_base": false
+            }
+        ],
+        "length": [
+            {
+                "code": "length-m",
+                "name": "Meter",
+                "symbol": "m",
+                "is_base": true
+            },
+            {
+                "code": "length-cm",
+                "name": "Centimeter",
+                "symbol": "cm",
+                "is_base": false
+            }
+        ],
+        "count": [
+            {
+                "code": "count-pcs",
+                "name": "Pieces",
+                "symbol": "pcs",
+                "is_base": true
+            },
+            {
+                "code": "count-dzn",
+                "name": "Dozen",
+                "symbol": "dzn",
+                "is_base": false
+            }
+        ],
+        "time": [
+            {
+                "code": "time-second",
+                "name": "Second",
+                "symbol": "second",
+                "is_base": true
+            },
+            {
+                "code": "time-minute",
+                "name": "Minute",
+                "symbol": "minute",
+                "is_base": false
+            },
+            {
+                "code": "time-hour",
+                "name": "Hour",
+                "symbol": "hour",
+                "is_base": false
+            },
+            {
+                "code": "time-day",
+                "name": "Day",
+                "symbol": "day",
+                "is_base": false
+            },
+            {
+                "code": "time-week",
+                "name": "Week",
+                "symbol": "week",
+                "is_base": false
+            },
+            {
+                "code": "time-month",
+                "name": "Month",
+                "symbol": "month",
+                "is_base": false
+            },
+            {
+                "code": "time-year",
+                "name": "Year",
+                "symbol": "year",
+                "is_base": false
+            }
+        ],
+        "volume": [
+            {
+                "code": "volume-litre",
+                "name": "Litre",
+                "symbol": "litre",
+                "is_base": true
+            },
+            {
+                "code": "volume-ml",
+                "name": "Millilitre",
+                "symbol": "ml",
+                "is_base": false
+            }
+        ]
+    }
+}

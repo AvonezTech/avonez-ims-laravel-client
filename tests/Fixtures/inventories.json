@@ -1,0 +1,112 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "internal_identifier": "AVON-1-NB-1-NV-20261208-AJF4AK",
+            "product_id": 1,
+            "product_variant_id": null,
+            "supplier_id": 1,
+            "purchase_item_id": 1,
+            "inventory_location_id": null,
+            "initial_quantity": "100.00",
+            "current_quantity": "98.76",
+            "measurement_unit": "count-pcs",
+            "measurement_unit_symbol": "pcs",
+            "quantity_in_base_unit": "74070.00",
+            "base_measurement_unit": "volume-ml",
+            "unit_cost": "105.0000",
+            "cost_currency": "USD",
+            "cost_measurement_unit": "count-pcs",
+            "stock_value": {
+                "amount": "10369.80",
+                "currency": "USD",
+                "is_known": true,
+                "is_free": false
+            },
+            "expires_at": null,
+            "is_expired": false,
+            "organization_id": 1,
+            "branch_id": null,
+            "product": {
+                "id": 1,
+                "external_id": null,
+                "name": "Local Raksi",
+                "slug": "local-raksi-NwJRXB",
+                "description": null,
+                "specifications": [],
+                "sku": null,
+                "barcode": null,
+                "category_id": 1,
+                "brand_id": null,
+                "product_type_id": 1,
+                "has_variants": false,
+                "is_active": true,
+                "base_measurement_unit": "volume-ml",
+                "measurement_units": [
+                    "volume",
+                    "count"
+                ],
+                "unit_conversions": [
+                    {
+                        "base_quantity": 750,
+                        "measurement_unit": "count-pcs"
+                    }
+                ],
+                "sales_price": [
+                    {
+                        "amount": "1000.00",
+                        "currency": "USD",
+                        "quantity": "1.00",
+                        "measurement_unit": "count-pcs"
+                    }
+                ],
+                "reorder_level": null,
+                "reorder_measurement_unit": null,
+                "organization_id": 1,
+                "branch_id": null,
+                "created_at": "2026-12-08T09:04:20+00:00",
+                "updated_at": "2026-12-08T09:04:20+00:00",
+                "deleted_at": null
+            },
+            "product_variant": null,
+            "location": null,
+            "created_at": "2026-12-08T09:04:58+00:00",
+            "updated_at": "2026-12-09T09:57:44+00:00"
+        }
+    ],
+    "links": {
+        "first": "https://ims.test/api/v1/inventories?per_page=2&include=product%2Clocation&page=1",
+        "last": "https://ims.test/api/v1/inventories?per_page=2&include=product%2Clocation&page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "links": [
+            {
+                "url": null,
+                "label": "&laquo; Previous",
+                "page": null,
+                "active": false
+            },
+            {
+                "url": "https://ims.test/api/v1/inventories?per_page=2&include=product%2Clocation&page=1",
+                "label": "1",
+                "page": 1,
+                "active": true
+            },
+            {
+                "url": null,
+                "label": "Next &raquo;",
+                "page": null,
+                "active": false
+            }
+        ],
+        "path": "https://ims.test/api/v1/inventories",
+        "per_page": 2,
+        "to": 1,
+        "total": 1
+    }
+}

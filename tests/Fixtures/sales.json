@@ -1,0 +1,151 @@
+{
+    "data": [
+        {
+            "id": 2,
+            "external_id": null,
+            "reference": "SALE-00002",
+            "customer_id": 2,
+            "user_id": 1,
+            "sold_at": "2026-12-09T00:00:00+00:00",
+            "billing": {
+                "currency": "USD",
+                "amount": "650.00",
+                "charge_total": "0.00",
+                "discount_total": "50.00",
+                "tax_total": "0.00",
+                "total_before_tax": "600.00",
+                "total": "600.00",
+                "charges": [],
+                "discounts": [
+                    {
+                        "name": "asdfgh",
+                        "type": "amount",
+                        "value": "50.0000",
+                        "amount": "50.00",
+                        "currency": "USD",
+                        "scope": "document",
+                        "source": "manual",
+                        "code": null,
+                        "order": 0
+                    }
+                ],
+                "taxes": []
+            },
+            "settlement": {
+                "state": "unpaid",
+                "payable_amount": "600.00",
+                "settled_amount": "0.00",
+                "credit_amount": "0.00",
+                "overdue_amount": "0.00",
+                "amount_due": "600.00",
+                "overpaid_amount": "0.00"
+            },
+            "is_voided": false,
+            "void_reason": null,
+            "voided_by": null,
+            "voided_at": null,
+            "organization_id": 1,
+            "branch_id": null,
+            "customer": {
+                "id": 2,
+                "external_id": null,
+                "name": "Test User",
+                "slug": "test-user-TLWXXS",
+                "tax_type": "OTHER",
+                "tax_number": null,
+                "primary_contact_person": "Test User",
+                "primary_contact_number": "9876543210",
+                "primary_contact_email": null,
+                "secondary_contacts": [],
+                "is_active": true,
+                "organization_id": 1,
+                "branch_id": null,
+                "created_at": "2026-12-08T09:12:17+00:00",
+                "updated_at": "2026-12-08T09:12:17+00:00",
+                "deleted_at": null
+            },
+            "items": [
+                {
+                    "id": 2,
+                    "sale_id": 2,
+                    "product_id": 1,
+                    "product_variant_id": null,
+                    "bundle_id": null,
+                    "bundle_key": null,
+                    "sub_item_id": 3,
+                    "inventory_id": 1,
+                    "quantity": "2.00",
+                    "measurement_unit": "volume-ml",
+                    "measurement_unit_symbol": "ml",
+                    "stock_quantity": "180.00",
+                    "unit_price": "325.00",
+                    "cost": "25.20",
+                    "cost_currency": "USD",
+                    "returned_quantity": "0.00",
+                    "returnable_quantity": "2.00",
+                    "billing": {
+                        "currency": "USD",
+                        "amount": "650.00",
+                        "charge_total": "0.00",
+                        "discount_total": "0.00",
+                        "tax_total": "0.00",
+                        "total_before_tax": "650.00",
+                        "total": "650.00",
+                        "charges": [],
+                        "discounts": [],
+                        "taxes": []
+                    },
+                    "expires_at": null,
+                    "created_at": "2026-12-09T09:57:44+00:00",
+                    "updated_at": "2026-12-09T09:57:44+00:00"
+                }
+            ],
+            "returns": [],
+            "payments": [],
+            "created_at": "2026-12-09T09:57:44+00:00",
+            "updated_at": "2026-12-09T09:57:44+00:00",
+            "deleted_at": null
+        }
+    ],
+    "links": {
+        "first": "https://ims.test/api/v1/sales?per_page=1&include=saleItems%2Ccustomer%2Cpayments%2CsaleReturns&page=1",
+        "last": "https://ims.test/api/v1/sales?per_page=1&include=saleItems%2Ccustomer%2Cpayments%2CsaleReturns&page=2",
+        "prev": null,
+        "next": "https://ims.test/api/v1/sales?per_page=1&include=saleItems%2Ccustomer%2Cpayments%2CsaleReturns&page=2"
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 2,
+        "links": [
+            {
+                "url": null,
+                "label": "&laquo; Previous",
+                "page": null,
+                "active": false
+            },
+            {
+                "url": "https://ims.test/api/v1/sales?per_page=1&include=saleItems%2Ccustomer%2Cpayments%2CsaleReturns&page=1",
+                "label": "1",
+                "page": 1,
+                "active": true
+            },
+            {
+                "url": "https://ims.test/api/v1/sales?per_page=1&include=saleItems%2Ccustomer%2Cpayments%2CsaleReturns&page=2",
+                "label": "2",
+                "page": 2,
+                "active": false
+            },
+            {
+                "url": "https://ims.test/api/v1/sales?per_page=1&include=saleItems%2Ccustomer%2Cpayments%2CsaleReturns&page=2",
+                "label": "Next &raquo;",
+                "page": 2,
+                "active": false
+            }
+        ],
+        "path": "https://ims.test/api/v1/sales",
+        "per_page": 1,
+        "to": 1,
+        "total": 2
+    }
+}

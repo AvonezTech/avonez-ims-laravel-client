@@ -1,0 +1,30 @@
+{
+    "data": [
+        {
+            "product_id": 12,
+            "product_variant_id": null,
+            "name": "Spring water 750 ml",
+            "reorder_level": "48.00",
+            "quantity": "26.00",
+            "shortfall": "22.00",
+            "measurement_unit": "count-pcs",
+            "measurement_unit_symbol": "pcs",
+            "is_out_of_stock": false,
+            "batch_count": 2,
+            "nearest_expiry": "2027-06-30T00:00:00+00:00"
+        },
+        {
+            "product_id": 15,
+            "product_variant_id": 44,
+            "name": "Spring water 750 ml — Sparkling",
+            "reorder_level": "24.00",
+            "quantity": "0.00",
+            "shortfall": "24.00",
+            "measurement_unit": "count-pcs",
+            "measurement_unit_symbol": "pcs",
+            "is_out_of_stock": true,
+            "batch_count": 0,
+            "nearest_expiry": null
+        }
+    ]
+}

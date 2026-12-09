@@ -1,0 +1,67 @@
+{
+    "data": [
+        {
+            "report": "sales",
+            "title": "Sales",
+            "options": {
+                "group_by": [
+                    "period",
+                    "product",
+                    "party"
+                ],
+                "product_id": "integer",
+                "product_variant_id": "integer"
+            }
+        },
+        {
+            "report": "purchases",
+            "title": "Purchases",
+            "options": {
+                "group_by": [
+                    "period",
+                    "product",
+                    "party"
+                ],
+                "product_id": "integer",
+                "product_variant_id": "integer"
+            }
+        },
+        {
+            "report": "profit-loss",
+            "title": "Profit & loss",
+            "options": {
+                "separate_discounts": "boolean"
+            }
+        },
+        {
+            "report": "inventory",
+            "title": "Inventory",
+            "options": {
+                "product_id": "integer",
+                "product_variant_id": "integer",
+                "supplier_id": "integer"
+            }
+        },
+        {
+            "report": "payments",
+            "title": "Payments",
+            "options": {
+                "view": [
+                    "method",
+                    "party",
+                    "ageing"
+                ]
+            }
+        },
+        {
+            "report": "customers",
+            "title": "Customers",
+            "options": []
+        },
+        {
+            "report": "suppliers",
+            "title": "Suppliers",
+            "options": []
+        }
+    ]
+}

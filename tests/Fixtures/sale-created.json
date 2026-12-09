@@ -1,0 +1,192 @@
+{
+    "data": {
+        "id": 412,
+        "external_id": "POS-9931",
+        "reference": "SALE-000412",
+        "customer_id": 18,
+        "user_id": 3,
+        "sold_at": "2026-12-08T14:05:00+00:00",
+        "billing": {
+            "currency": "NPR",
+            "amount": "300.00",
+            "charge_total": "27.00",
+            "discount_total": "30.00",
+            "tax_total": "33.80",
+            "total_before_tax": "297.00",
+            "total": "330.80",
+            "charges": [
+                {
+                    "name": "Service charge",
+                    "type": "percent",
+                    "value": "10.0000",
+                    "amount": "27.00",
+                    "currency": "NPR",
+                    "scope": "bill",
+                    "source": "additional_charge",
+                    "code": null,
+                    "order": 1
+                }
+            ],
+            "discounts": [
+                {
+                    "name": "New year 10%",
+                    "type": "percent",
+                    "value": "10.0000",
+                    "amount": "30.00",
+                    "currency": "NPR",
+                    "scope": "bill",
+                    "source": "discount",
+                    "code": "NEWYEAR",
+                    "order": 1
+                }
+            ],
+            "taxes": [
+                {
+                    "name": "VAT",
+                    "type": "percent",
+                    "value": "13.0000",
+                    "amount": "33.80",
+                    "currency": "NPR",
+                    "scope": "line",
+                    "source": "tax",
+                    "code": null,
+                    "order": 1
+                }
+            ]
+        },
+        "settlement": {
+            "state": "paid",
+            "payable_amount": "330.80",
+            "settled_amount": "330.80",
+            "credit_amount": "0.00",
+            "overdue_amount": "0.00",
+            "amount_due": "0.00",
+            "overpaid_amount": "0.00"
+        },
+        "is_voided": false,
+        "void_reason": null,
+        "voided_by": null,
+        "voided_at": null,
+        "customer": null,
+        "items": [
+            {
+                "id": 901,
+                "sale_id": 412,
+                "product_id": 12,
+                "product_variant_id": null,
+                "bundle_id": null,
+                "bundle_key": null,
+                "sub_item_id": null,
+                "inventory_id": 318,
+                "quantity": "2.00",
+                "measurement_unit": "count-pcs",
+                "measurement_unit_symbol": "pcs",
+                "stock_quantity": "2.00",
+                "unit_price": "150.00",
+                "cost": "85.00",
+                "cost_currency": "NPR",
+                "returned_quantity": "1.00",
+                "returnable_quantity": "1.00",
+                "billing": {
+                    "currency": "NPR",
+                    "amount": "300.00",
+                    "charge_total": "0.00",
+                    "discount_total": "0.00",
+                    "tax_total": "33.80",
+                    "total_before_tax": "300.00",
+                    "total": "333.80",
+                    "charges": [],
+                    "discounts": [],
+                    "taxes": [
+                        {
+                            "name": "VAT",
+                            "type": "percent",
+                            "value": "13.0000",
+                            "amount": "33.80",
+                            "currency": "NPR",
+                            "scope": "line",
+                            "source": "tax",
+                            "code": null,
+                            "order": 1
+                        }
+                    ]
+                },
+                "expires_at": null,
+                "product": null,
+                "product_variant": null,
+                "inventory": null,
+                "organization_id": 1,
+                "branch_id": 2,
+                "created_at": "2026-12-08T14:05:00+00:00",
+                "updated_at": "2026-12-08T14:05:00+00:00"
+            }
+        ],
+        "returns": null,
+        "payments": [
+            {
+                "id": 1204,
+                "external_id": "PAY-77120",
+                "reference": "PAY-001204",
+                "payable_type": "sale",
+                "payable_id": 412,
+                "customer_id": 18,
+                "supplier_id": null,
+                "direction": "received",
+                "method": "card",
+                "status": "completed",
+                "currency": "NPR",
+                "amount": "300.00",
+                "reference_number": "TXN-55120",
+                "description": "Paid against SALE-412",
+                "paid_at": "2026-12-08T14:06:00+00:00",
+                "due_at": null,
+                "is_settlement": true,
+                "is_outstanding_credit": false,
+                "is_overdue": false,
+                "days_overdue": 0,
+                "user_id": 3,
+                "logs": null,
+                "organization_id": 1,
+                "branch_id": 2,
+                "created_at": "2026-12-08T14:05:00+00:00",
+                "updated_at": "2026-12-08T14:05:00+00:00"
+            },
+            {
+                "id": 1205,
+                "external_id": null,
+                "reference": "PAY-001205",
+                "payable_type": "sale",
+                "payable_id": 412,
+                "customer_id": 18,
+                "supplier_id": null,
+                "direction": "received",
+                "method": "credit",
+                "status": "pending",
+                "currency": "NPR",
+                "amount": "150.00",
+                "reference_number": null,
+                "description": "On account",
+                "paid_at": "2026-12-08T14:06:00+00:00",
+                "due_at": "2027-01-08T00:00:00+00:00",
+                "is_settlement": false,
+                "is_outstanding_credit": true,
+                "is_overdue": false,
+                "days_overdue": 0,
+                "user_id": 3,
+                "logs": null,
+                "organization_id": 1,
+                "branch_id": 2,
+                "created_at": "2026-12-08T14:05:00+00:00",
+                "updated_at": "2026-12-08T14:05:00+00:00"
+            }
+        ],
+        "organization_id": 1,
+        "branch_id": 2,
+        "created_at": "2026-12-08T14:05:00+00:00",
+        "updated_at": "2026-12-08T14:05:00+00:00",
+        "deleted_at": null
+    },
+    "warnings": [
+        "Item 0 (Spring water 750 ml) was short by 2.00 pcs. The sale went through: the shortfall was made from its recipe where there is one, and recorded as unaccounted stock where there is not."
+    ]
+}

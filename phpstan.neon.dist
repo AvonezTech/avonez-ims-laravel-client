@@ -3,5 +3,9 @@ parameters:
     paths:
         - src
         - config
-        - routes
+    # This is a package, so its config file does not sit at the application's
+    # config_path(). Tell larastan where it is, or every env() call in it reads
+    # as an env() call outside the config directory.
+    configDirectories:
+        - %currentWorkingDirectory%/config
     tmpDir: build/phpstan

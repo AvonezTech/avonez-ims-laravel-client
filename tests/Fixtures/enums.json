@@ -1,0 +1,260 @@
+{
+    "data": {
+        "payment_method": [
+            {
+                "value": "cash",
+                "label": "Cash"
+            },
+            {
+                "value": "credit",
+                "label": "Credit"
+            },
+            {
+                "value": "esewa",
+                "label": "eSewa"
+            },
+            {
+                "value": "khalti",
+                "label": "Khalti"
+            },
+            {
+                "value": "fonepay",
+                "label": "Fonepay"
+            },
+            {
+                "value": "bank-transfer",
+                "label": "Bank transfer"
+            },
+            {
+                "value": "cheque",
+                "label": "Cheque"
+            },
+            {
+                "value": "card",
+                "label": "Card"
+            }
+        ],
+        "payment_status": [
+            {
+                "value": "pending",
+                "label": "Pending"
+            },
+            {
+                "value": "completed",
+                "label": "Completed"
+            },
+            {
+                "value": "failed",
+                "label": "Failed"
+            },
+            {
+                "value": "cancelled",
+                "label": "Cancelled"
+            },
+            {
+                "value": "refunded",
+                "label": "Refunded"
+            }
+        ],
+        "payment_direction": [
+            {
+                "value": "received",
+                "label": "Received"
+            },
+            {
+                "value": "paid",
+                "label": "Paid"
+            }
+        ],
+        "payment_state": [
+            {
+                "value": "unpaid",
+                "label": "Unpaid"
+            },
+            {
+                "value": "partially-paid",
+                "label": "Part paid"
+            },
+            {
+                "value": "paid",
+                "label": "Paid"
+            },
+            {
+                "value": "overpaid",
+                "label": "Overpaid"
+            },
+            {
+                "value": "nothing-due",
+                "label": "Nothing due"
+            }
+        ],
+        "inventory_action": [
+            {
+                "value": "opening",
+                "label": "Opening"
+            },
+            {
+                "value": "increment",
+                "label": "Increment"
+            },
+            {
+                "value": "decrement",
+                "label": "Decrement"
+            },
+            {
+                "value": "adjustment",
+                "label": "Adjustment"
+            },
+            {
+                "value": "sales",
+                "label": "Sales"
+            },
+            {
+                "value": "sales-return",
+                "label": "Sales Return"
+            },
+            {
+                "value": "purchase-return",
+                "label": "Purchase Return"
+            },
+            {
+                "value": "relocated",
+                "label": "Relocated"
+            },
+            {
+                "value": "transfer-out",
+                "label": "Transfer Out"
+            },
+            {
+                "value": "transfer-in",
+                "label": "Transfer In"
+            },
+            {
+                "value": "manufacture",
+                "label": "Manufacture"
+            },
+            {
+                "value": "unaccounted",
+                "label": "Unaccounted"
+            },
+            {
+                "value": "wastage",
+                "label": "Wastage"
+            }
+        ],
+        "wastage_reason": [
+            {
+                "value": "expired",
+                "label": "Expired"
+            },
+            {
+                "value": "damaged",
+                "label": "Damaged"
+            },
+            {
+                "value": "lost",
+                "label": "Lost"
+            },
+            {
+                "value": "theft",
+                "label": "Theft"
+            },
+            {
+                "value": "other",
+                "label": "Other"
+            }
+        ],
+        "inventory_transfer_status": [
+            {
+                "value": "draft",
+                "label": "Draft"
+            },
+            {
+                "value": "dispatched",
+                "label": "Dispatched"
+            },
+            {
+                "value": "received",
+                "label": "Received"
+            },
+            {
+                "value": "cancelled",
+                "label": "Cancelled"
+            }
+        ],
+        "stock_take_status": [
+            {
+                "value": "draft",
+                "label": "Counting"
+            },
+            {
+                "value": "posted",
+                "label": "Posted"
+            }
+        ],
+        "adjustment_type": [
+            {
+                "value": "percent",
+                "label": "Percentage"
+            },
+            {
+                "value": "amount",
+                "label": "Fixed amount"
+            }
+        ],
+        "charge_scope": [
+            {
+                "value": "sales",
+                "label": "Sales"
+            },
+            {
+                "value": "purchases",
+                "label": "Purchases"
+            },
+            {
+                "value": "both",
+                "label": "Sales and purchases"
+            }
+        ],
+        "discount_application": [
+            {
+                "value": "automatic",
+                "label": "Applied automatically"
+            },
+            {
+                "value": "code",
+                "label": "Requires a code"
+            }
+        ],
+        "tax_type": [
+            {
+                "value": "PAN",
+                "label": "PAN"
+            },
+            {
+                "value": "VAT",
+                "label": "VAT"
+            },
+            {
+                "value": "OTHER",
+                "label": "Other"
+            }
+        ],
+        "attachment_type": [
+            "product",
+            "product-variant",
+            "brand",
+            "category",
+            "product-type",
+            "inventory",
+            "organization",
+            "branch"
+        ],
+        "payable_type": [
+            "sale",
+            "purchase",
+            "sale-return",
+            "purchase-return"
+        ]
+    }
+}

@@ -1,0 +1,174 @@
+{
+    "data": {
+        "report": "profit-loss",
+        "title": "Profit & loss",
+        "filters": {
+            "from": "2026-12-01T00:00:00+00:00",
+            "until": "2026-12-09T23:59:59+00:00",
+            "currency": "USD",
+            "branch_id": null,
+            "options": []
+        },
+        "columns": [
+            {
+                "key": "line",
+                "heading": "Line"
+            },
+            {
+                "key": "amount",
+                "heading": "Amount (USD)"
+            },
+            {
+                "key": "note",
+                "heading": "Note"
+            }
+        ],
+        "rows": [
+            {
+                "id": "sales",
+                "line": "Sales before discount",
+                "amount": "4400.00",
+                "note": null
+            },
+            {
+                "id": "discount",
+                "line": "Discounts given",
+                "amount": "-750.00",
+                "note": null
+            },
+            {
+                "id": "returns",
+                "line": "Returns",
+                "amount": "0.00",
+                "note": null
+            },
+            {
+                "id": "revenue",
+                "line": "Revenue",
+                "amount": "3650.00",
+                "note": null
+            },
+            {
+                "id": "cost",
+                "line": "Cost of goods sold",
+                "amount": "-130.20",
+                "note": null
+            },
+            {
+                "id": "gross_profit",
+                "line": "Gross profit",
+                "amount": "3519.80",
+                "note": "96.4%"
+            },
+            {
+                "id": "wastage",
+                "line": "Wastage",
+                "amount": "0.00",
+                "note": null
+            },
+            {
+                "id": "net_profit",
+                "line": "Net profit",
+                "amount": "3519.80",
+                "note": "96.4%"
+            },
+            {
+                "id": "tax_collected",
+                "line": "Tax collected for the government",
+                "amount": "0.00",
+                "note": "Owed, not earned — left out of revenue."
+            },
+            {
+                "id": "uncosted",
+                "line": "Revenue from stock with no known cost",
+                "amount": "0.00",
+                "note": null
+            },
+            {
+                "id": "discount_gained",
+                "line": "Discount gained on purchases",
+                "amount": "0.00",
+                "note": "Already taken off what stock cost."
+            }
+        ],
+        "stats": [
+            {
+                "label": "Revenue",
+                "value": "$3,650.00",
+                "description": "Sales less discounts and returns, without government tax"
+            },
+            {
+                "label": "Gross profit",
+                "value": "$3,519.80",
+                "description": "96.4% margin"
+            },
+            {
+                "label": "Net profit",
+                "value": "$3,519.80",
+                "description": "After $0.00 of wastage"
+            }
+        ],
+        "chart": {
+            "type": "bar",
+            "heading": "Revenue, cost and profit",
+            "labels": [
+                "Dec 01",
+                "Dec 02",
+                "Dec 03",
+                "Dec 04",
+                "Dec 05",
+                "Dec 06",
+                "Dec 07",
+                "Dec 08",
+                "Dec 09"
+            ],
+            "datasets": [
+                {
+                    "label": "Revenue",
+                    "data": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        3000,
+                        650
+                    ],
+                    "backgroundColor": "#3b82f6"
+                },
+                {
+                    "label": "Cost of goods sold",
+                    "data": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        105,
+                        25.2
+                    ],
+                    "backgroundColor": "#f59e0b"
+                },
+                {
+                    "label": "Gross profit",
+                    "data": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        2895,
+                        624.8
+                    ],
+                    "backgroundColor": "#10b981"
+                }
+            ]
+        }
+    }
+}

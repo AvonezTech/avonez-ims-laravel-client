@@ -1,0 +1,8 @@
+{
+    "message": "The batch correction would make inventory INV-1-1-000318 negative.",
+    "errors": {
+        "initial_quantity": [
+            "The batch correction would make inventory INV-1-1-000318 negative."
+        ]
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "data": [
+        {
+            "id": 31,
+            "product_id": 21,
+            "product_variant_id": null,
+            "component_product_id": 12,
+            "component_product_variant_id": null,
+            "quantity": "250.00",
+            "measurement_unit": "volume-ml",
+            "measurement_unit_symbol": "ml",
+            "note": "One glass of water per jug.",
+            "component_product": null,
+            "component_product_variant": null,
+            "organization_id": 1,
+            "branch_id": null,
+            "created_at": "2026-11-02T09:14:00+00:00",
+            "updated_at": "2026-12-01T11:40:00+00:00"
+        }
+    ],
+    "links": {
+        "first": "https://ims.example.com/api/v1/recipes?page=1",
+        "last": "https://ims.example.com/api/v1/recipes?page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "path": "https://ims.example.com/api/v1/recipes",
+        "per_page": 25,
+        "to": 1,
+        "total": 1
+    }
+}

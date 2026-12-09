@@ -1,0 +1,47 @@
+{
+    "data": [
+        {
+            "id": 2,
+            "code": "CHG-0002",
+            "name": "Service charge",
+            "description": "Added to the bill and kept by the business.",
+            "applies_to": "sales",
+            "order": 1,
+            "is_active": true,
+            "rates": [
+                {
+                    "id": 4,
+                    "currency": "NPR",
+                    "type": "percent",
+                    "value": "10.0000"
+                }
+            ],
+            "attachments": [
+                {
+                    "type": "organization",
+                    "id": 1
+                }
+            ],
+            "organization_id": 1,
+            "branch_id": null,
+            "created_at": "2026-11-02T09:14:00+00:00",
+            "updated_at": "2026-12-01T11:40:00+00:00",
+            "deleted_at": null
+        }
+    ],
+    "links": {
+        "first": "https://ims.example.com/api/v1/charges?page=1",
+        "last": "https://ims.example.com/api/v1/charges?page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "path": "https://ims.example.com/api/v1/charges",
+        "per_page": 25,
+        "to": 1,
+        "total": 1
+    }
+}

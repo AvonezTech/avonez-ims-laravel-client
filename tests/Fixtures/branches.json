@@ -1,0 +1,22 @@
+{
+    "data": [
+        {
+            "id": 2,
+            "name": "Chitwan Branch",
+            "slug": "chitwan-branch-wbhvqLInN4",
+            "address": "Sauraha, Chitwan",
+            "status": "active",
+            "email": null,
+            "phone": null
+        },
+        {
+            "id": 1,
+            "name": "Main Branch",
+            "slug": "main-branch-nm8fILtmbe",
+            "address": "Yekikaran Sadak",
+            "status": "active",
+            "email": null,
+            "phone": null
+        }
+    ]
+}

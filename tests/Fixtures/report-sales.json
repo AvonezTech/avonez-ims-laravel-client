@@ -1,0 +1,144 @@
+{
+    "data": {
+        "report": "sales",
+        "title": "Sales",
+        "filters": {
+            "from": "2026-12-01T00:00:00+00:00",
+            "until": "2026-12-09T23:59:59+00:00",
+            "currency": "USD",
+            "branch_id": null,
+            "options": {
+                "group_by": "product"
+            }
+        },
+        "columns": [
+            {
+                "key": "label",
+                "heading": "Product"
+            },
+            {
+                "key": "documents",
+                "heading": "Sales"
+            },
+            {
+                "key": "quantity_label",
+                "heading": "Quantity"
+            },
+            {
+                "key": "amount",
+                "heading": "Amount (USD)"
+            },
+            {
+                "key": "charge",
+                "heading": "Charges (USD)"
+            },
+            {
+                "key": "discount",
+                "heading": "Discount (USD)"
+            },
+            {
+                "key": "tax",
+                "heading": "Tax (USD)"
+            },
+            {
+                "key": "total",
+                "heading": "Total (USD)"
+            },
+            {
+                "key": "returns",
+                "heading": "Returned (USD)"
+            },
+            {
+                "key": "net",
+                "heading": "Net (USD)"
+            }
+        ],
+        "rows": [
+            {
+                "id": "1-0",
+                "label": "Local Raksi",
+                "documents": 2,
+                "quantity_label": "27.00 ml",
+                "amount": "4400.00",
+                "charge": "0.00",
+                "discount": "750.00",
+                "tax": "0.00",
+                "total": "3650.00",
+                "returns": "0.00",
+                "net": "3650.00"
+            }
+        ],
+        "stats": [
+            {
+                "label": "Sales",
+                "value": "2",
+                "description": "Averaging $1,800.00"
+            },
+            {
+                "label": "Amount",
+                "value": "$4,400.00",
+                "description": "$0.00 charges, $800.00 discount"
+            },
+            {
+                "label": "Total",
+                "value": "$3,600.00",
+                "description": "$0.00 tax included"
+            },
+            {
+                "label": "Returned",
+                "value": "$0.00",
+                "description": "Net $3,600.00"
+            }
+        ],
+        "chart": {
+            "type": "line",
+            "heading": "Sales over time",
+            "labels": [
+                "Dec 01",
+                "Dec 02",
+                "Dec 03",
+                "Dec 04",
+                "Dec 05",
+                "Dec 06",
+                "Dec 07",
+                "Dec 08",
+                "Dec 09"
+            ],
+            "datasets": [
+                {
+                    "label": "Total",
+                    "data": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        3000,
+                        600
+                    ],
+                    "borderColor": "#3b82f6",
+                    "backgroundColor": "rgba(59, 130, 246, 0.15)",
+                    "fill": true
+                },
+                {
+                    "label": "Returned",
+                    "data": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "borderColor": "#f59e0b",
+                    "backgroundColor": "rgba(245, 158, 11, 0.15)"
+                }
+            ]
+        }
+    }
+}

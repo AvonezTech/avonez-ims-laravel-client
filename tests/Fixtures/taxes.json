@@ -1,0 +1,46 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "code": "TAX-0001",
+            "name": "VAT",
+            "description": "Value added tax, collected for the government.",
+            "order": 1,
+            "is_active": true,
+            "rates": [
+                {
+                    "id": 1,
+                    "currency": "NPR",
+                    "type": "percent",
+                    "value": "13.0000"
+                }
+            ],
+            "attachments": [
+                {
+                    "type": "product-type",
+                    "id": 2
+                }
+            ],
+            "organization_id": 1,
+            "branch_id": null,
+            "created_at": "2026-11-02T09:14:00+00:00",
+            "updated_at": "2026-12-01T11:40:00+00:00",
+            "deleted_at": null
+        }
+    ],
+    "links": {
+        "first": "https://ims.example.com/api/v1/taxes?page=1",
+        "last": "https://ims.example.com/api/v1/taxes?page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "path": "https://ims.example.com/api/v1/taxes",
+        "per_page": 25,
+        "to": 1,
+        "total": 1
+    }
+}

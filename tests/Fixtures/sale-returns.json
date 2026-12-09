@@ -1,0 +1,133 @@
+{
+    "data": [
+        {
+            "id": 55,
+            "reference": "SRET-000055",
+            "sale_id": 412,
+            "customer_id": 18,
+            "user_id": 3,
+            "reason": "Wrong size.",
+            "returned_at": "2026-12-08T16:00:00+00:00",
+            "billing": {
+                "currency": "NPR",
+                "amount": "150.00",
+                "charge_total": "13.50",
+                "discount_total": "15.00",
+                "tax_total": "16.90",
+                "total_before_tax": "148.50",
+                "total": "165.40",
+                "charges": [
+                    {
+                        "name": "Service charge",
+                        "type": "percent",
+                        "value": "10.0000",
+                        "amount": "13.50",
+                        "currency": "NPR",
+                        "scope": "bill",
+                        "source": "additional_charge",
+                        "code": null,
+                        "order": 1
+                    }
+                ],
+                "discounts": [
+                    {
+                        "name": "New year 10%",
+                        "type": "percent",
+                        "value": "10.0000",
+                        "amount": "15.00",
+                        "currency": "NPR",
+                        "scope": "bill",
+                        "source": "discount",
+                        "code": "NEWYEAR",
+                        "order": 1
+                    }
+                ],
+                "taxes": [
+                    {
+                        "name": "VAT",
+                        "type": "percent",
+                        "value": "13.0000",
+                        "amount": "16.90",
+                        "currency": "NPR",
+                        "scope": "line",
+                        "source": "tax",
+                        "code": null,
+                        "order": 1
+                    }
+                ]
+            },
+            "settlement": {
+                "state": "unpaid",
+                "payable_amount": "165.40",
+                "settled_amount": "0.00",
+                "credit_amount": "0.00",
+                "overdue_amount": "0.00",
+                "amount_due": "165.40",
+                "overpaid_amount": "0.00"
+            },
+            "items": [
+                {
+                    "id": 1301,
+                    "sale_return_id": 55,
+                    "sale_item_id": 901,
+                    "product_id": 12,
+                    "product_variant_id": null,
+                    "inventory_id": 318,
+                    "quantity": "1.00",
+                    "measurement_unit": "count-pcs",
+                    "measurement_unit_symbol": "pcs",
+                    "unit_price": "150.00",
+                    "billing": {
+                        "currency": "NPR",
+                        "amount": "150.00",
+                        "charge_total": "0.00",
+                        "discount_total": "0.00",
+                        "tax_total": "16.90",
+                        "total_before_tax": "150.00",
+                        "total": "166.90",
+                        "charges": [],
+                        "discounts": [],
+                        "taxes": [
+                            {
+                                "name": "VAT",
+                                "type": "percent",
+                                "value": "13.0000",
+                                "amount": "16.90",
+                                "currency": "NPR",
+                                "scope": "line",
+                                "source": "tax",
+                                "code": null,
+                                "order": 1
+                            }
+                        ]
+                    },
+                    "returned_at": "2026-12-08T16:00:00+00:00",
+                    "organization_id": 1,
+                    "branch_id": 2,
+                    "created_at": "2026-12-08T16:00:00+00:00",
+                    "updated_at": "2026-12-08T16:00:00+00:00"
+                }
+            ],
+            "payments": null,
+            "organization_id": 1,
+            "branch_id": 2,
+            "created_at": "2026-12-08T16:00:00+00:00",
+            "updated_at": "2026-12-08T16:00:00+00:00"
+        }
+    ],
+    "links": {
+        "first": "https://ims.example.com/api/v1/sale-returns?page=1",
+        "last": "https://ims.example.com/api/v1/sale-returns?page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "path": "https://ims.example.com/api/v1/sale-returns",
+        "per_page": 25,
+        "to": 1,
+        "total": 1
+    }
+}

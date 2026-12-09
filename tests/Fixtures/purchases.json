@@ -1,0 +1,204 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "external_id": null,
+            "reference": "PUR-00001",
+            "supplier_id": 1,
+            "user_id": 1,
+            "purchased_at": "2026-12-08T00:00:00+00:00",
+            "billing": {
+                "currency": "USD",
+                "amount": "10000.00",
+                "charge_total": "500.00",
+                "discount_total": "0.00",
+                "tax_total": "0.00",
+                "total_before_tax": "10500.00",
+                "total": "10500.00",
+                "charges": [
+                    {
+                        "name": "Delivery",
+                        "type": "amount",
+                        "value": "500.0000",
+                        "amount": "500.00",
+                        "currency": "USD",
+                        "scope": "line",
+                        "source": "manual",
+                        "code": null,
+                        "order": 0
+                    }
+                ],
+                "discounts": [],
+                "taxes": []
+            },
+            "settlement": {
+                "state": "partially-paid",
+                "payable_amount": "10500.00",
+                "settled_amount": "10000.00",
+                "credit_amount": "500.00",
+                "overdue_amount": "0.00",
+                "amount_due": "500.00",
+                "overpaid_amount": "0.00"
+            },
+            "is_voided": false,
+            "void_reason": null,
+            "voided_by": null,
+            "voided_at": null,
+            "organization_id": 1,
+            "branch_id": null,
+            "supplier": {
+                "id": 1,
+                "external_id": null,
+                "name": "Test Supplier",
+                "slug": "test-supplier-etykZ9",
+                "tax_type": "OTHER",
+                "tax_number": null,
+                "primary_contact_person": "Test Supplier",
+                "primary_contact_number": null,
+                "primary_contact_email": null,
+                "secondary_contacts": [],
+                "is_active": true,
+                "organization_id": 1,
+                "branch_id": null,
+                "created_at": "2026-12-08T08:07:27+00:00",
+                "updated_at": "2026-12-08T08:07:27+00:00",
+                "deleted_at": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "purchase_id": 1,
+                    "product_id": 1,
+                    "product_variant_id": null,
+                    "supplier_id": 1,
+                    "inventory_location_id": null,
+                    "quantity": "100.00",
+                    "measurement_unit": "count-pcs",
+                    "measurement_unit_symbol": "pcs",
+                    "unit_price": "100.00",
+                    "billing": {
+                        "currency": "USD",
+                        "amount": "10000.00",
+                        "charge_total": "500.00",
+                        "discount_total": "0.00",
+                        "tax_total": "0.00",
+                        "total_before_tax": "10500.00",
+                        "total": "10500.00",
+                        "charges": [
+                            {
+                                "name": "Delivery",
+                                "type": "amount",
+                                "value": "500.0000",
+                                "amount": "500.00",
+                                "currency": "USD",
+                                "scope": "line",
+                                "source": "manual",
+                                "code": null,
+                                "order": 0
+                            }
+                        ],
+                        "discounts": [],
+                        "taxes": []
+                    },
+                    "expires_at": null,
+                    "created_at": "2026-12-08T09:04:58+00:00",
+                    "updated_at": "2026-12-08T09:05:52+00:00"
+                }
+            ],
+            "payments": [
+                {
+                    "id": 1,
+                    "external_id": null,
+                    "reference": "PAY-00001",
+                    "payable_type": "purchase",
+                    "payable_id": 1,
+                    "customer_id": null,
+                    "supplier_id": 1,
+                    "direction": "paid",
+                    "method": "cash",
+                    "status": "completed",
+                    "currency": "USD",
+                    "amount": "10000.00",
+                    "reference_number": null,
+                    "description": "Payment for purchase PUR-00001 — Test Supplier",
+                    "paid_at": "2026-12-08T09:06:00+00:00",
+                    "due_at": null,
+                    "is_settlement": true,
+                    "is_outstanding_credit": false,
+                    "is_overdue": false,
+                    "days_overdue": 0,
+                    "user_id": 1,
+                    "organization_id": 1,
+                    "branch_id": null,
+                    "created_at": "2026-12-08T09:06:51+00:00",
+                    "updated_at": "2026-12-08T09:06:51+00:00"
+                },
+                {
+                    "id": 2,
+                    "external_id": null,
+                    "reference": "PAY-00002",
+                    "payable_type": "purchase",
+                    "payable_id": 1,
+                    "customer_id": null,
+                    "supplier_id": 1,
+                    "direction": "paid",
+                    "method": "credit",
+                    "status": "pending",
+                    "currency": "USD",
+                    "amount": "500.00",
+                    "reference_number": null,
+                    "description": "Payment for purchase PUR-00001 — Test Supplier",
+                    "paid_at": "2026-12-08T09:06:00+00:00",
+                    "due_at": "2026-12-19T00:00:00+00:00",
+                    "is_settlement": false,
+                    "is_outstanding_credit": true,
+                    "is_overdue": false,
+                    "days_overdue": 0,
+                    "user_id": 1,
+                    "organization_id": 1,
+                    "branch_id": null,
+                    "created_at": "2026-12-08T09:07:16+00:00",
+                    "updated_at": "2026-12-08T09:07:16+00:00"
+                }
+            ],
+            "created_at": "2026-12-08T09:04:58+00:00",
+            "updated_at": "2026-12-08T09:05:52+00:00",
+            "deleted_at": null
+        }
+    ],
+    "links": {
+        "first": "https://ims.test/api/v1/purchases?per_page=1&include=purchaseItems%2Csupplier%2Cpayments&page=1",
+        "last": "https://ims.test/api/v1/purchases?per_page=1&include=purchaseItems%2Csupplier%2Cpayments&page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "links": [
+            {
+                "url": null,
+                "label": "&laquo; Previous",
+                "page": null,
+                "active": false
+            },
+            {
+                "url": "https://ims.test/api/v1/purchases?per_page=1&include=purchaseItems%2Csupplier%2Cpayments&page=1",
+                "label": "1",
+                "page": 1,
+                "active": true
+            },
+            {
+                "url": null,
+                "label": "Next &raquo;",
+                "page": null,
+                "active": false
+            }
+        ],
+        "path": "https://ims.test/api/v1/purchases",
+        "per_page": 1,
+        "to": 1,
+        "total": 1
+    }
+}

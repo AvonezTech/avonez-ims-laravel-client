@@ -1,0 +1,118 @@
+{
+    "data": {
+        "id": 188,
+        "external_id": "PO-2026-1188",
+        "reference": "PUR-000188",
+        "supplier_id": 7,
+        "user_id": 3,
+        "purchased_at": "2026-12-01T09:00:00+00:00",
+        "billing": {
+            "currency": "NPR",
+            "amount": "4250.00",
+            "charge_total": "500.00",
+            "discount_total": "0.00",
+            "tax_total": "0.00",
+            "total_before_tax": "4750.00",
+            "total": "4750.00",
+            "charges": [
+                {
+                    "name": "Freight",
+                    "type": "amount",
+                    "value": "500.0000",
+                    "amount": "500.00",
+                    "currency": "NPR",
+                    "scope": "bill",
+                    "source": "manual",
+                    "code": null,
+                    "order": 1
+                }
+            ],
+            "discounts": [],
+            "taxes": []
+        },
+        "settlement": {
+            "state": "partially-paid",
+            "payable_amount": "4750.00",
+            "settled_amount": "4250.00",
+            "credit_amount": "0.00",
+            "overdue_amount": "0.00",
+            "amount_due": "500.00",
+            "overpaid_amount": "0.00"
+        },
+        "is_voided": false,
+        "void_reason": null,
+        "voided_by": null,
+        "voided_at": null,
+        "supplier": null,
+        "items": [
+            {
+                "id": 640,
+                "purchase_id": 188,
+                "product_id": 12,
+                "product_variant_id": null,
+                "supplier_id": 7,
+                "inventory_location_id": 3,
+                "quantity": "100.00",
+                "measurement_unit": "count-pcs",
+                "measurement_unit_symbol": "pcs",
+                "unit_price": "42.50",
+                "billing": {
+                    "currency": "NPR",
+                    "amount": "4250.00",
+                    "charge_total": "0.00",
+                    "discount_total": "0.00",
+                    "tax_total": "0.00",
+                    "total_before_tax": "4250.00",
+                    "total": "4250.00",
+                    "charges": [],
+                    "discounts": [],
+                    "taxes": []
+                },
+                "expires_at": "2027-06-30T00:00:00+00:00",
+                "product": null,
+                "product_variant": null,
+                "inventory": null,
+                "organization_id": 1,
+                "branch_id": 2,
+                "created_at": "2026-12-01T09:05:00+00:00",
+                "updated_at": "2026-12-01T09:05:00+00:00"
+            }
+        ],
+        "returns": null,
+        "payments": [
+            {
+                "id": 1180,
+                "external_id": null,
+                "reference": "PAY-001180",
+                "payable_type": "purchase",
+                "payable_id": 188,
+                "customer_id": null,
+                "supplier_id": 7,
+                "direction": "paid",
+                "method": "bank-transfer",
+                "status": "completed",
+                "currency": "NPR",
+                "amount": "4250.00",
+                "reference_number": "NEFT-99120",
+                "description": "Paid against PUR-000188",
+                "paid_at": "2026-12-08T14:06:00+00:00",
+                "due_at": null,
+                "is_settlement": true,
+                "is_outstanding_credit": false,
+                "is_overdue": false,
+                "days_overdue": 0,
+                "user_id": 3,
+                "logs": null,
+                "organization_id": 1,
+                "branch_id": 2,
+                "created_at": "2026-12-08T14:05:00+00:00",
+                "updated_at": "2026-12-08T14:05:00+00:00"
+            }
+        ],
+        "organization_id": 1,
+        "branch_id": 2,
+        "created_at": "2026-12-01T09:05:00+00:00",
+        "updated_at": "2026-12-01T09:05:00+00:00",
+        "deleted_at": null
+    }
+}

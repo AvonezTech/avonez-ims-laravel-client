@@ -1,0 +1,58 @@
+{
+    "data": {
+        "id": 12,
+        "reference": "TAKE-000012",
+        "status": "draft",
+        "status_label": "Draft",
+        "is_draft": true,
+        "note": "Month end, dry store only.",
+        "posted_at": null,
+        "posted_by": null,
+        "user_id": 3,
+        "organization_id": 1,
+        "branch_id": 2,
+        "lines": [
+            {
+                "id": 3301,
+                "stock_take_id": 12,
+                "inventory_id": 318,
+                "product_id": 12,
+                "product_variant_id": null,
+                "expected_quantity": null,
+                "counted_quantity": "22.00",
+                "difference": null,
+                "measurement_unit": "count-pcs",
+                "measurement_unit_symbol": "pcs",
+                "inventory_log_id": null,
+                "note": "Counted on the shelf, 2 missing.",
+                "inventory": null,
+                "product": null,
+                "product_variant": null,
+                "created_at": "2026-12-08T10:00:00+00:00",
+                "updated_at": "2026-12-08T10:40:00+00:00"
+            },
+            {
+                "id": 3302,
+                "stock_take_id": 12,
+                "inventory_id": 402,
+                "product_id": 12,
+                "product_variant_id": null,
+                "expected_quantity": null,
+                "counted_quantity": null,
+                "difference": null,
+                "measurement_unit": "count-pcs",
+                "measurement_unit_symbol": "pcs",
+                "inventory_log_id": null,
+                "note": null,
+                "inventory": null,
+                "product": null,
+                "product_variant": null,
+                "created_at": "2026-12-08T10:00:00+00:00",
+                "updated_at": "2026-12-08T10:00:00+00:00"
+            }
+        ],
+        "lines_count": 2,
+        "created_at": "2026-12-08T10:00:00+00:00",
+        "updated_at": "2026-12-08T10:40:00+00:00"
+    }
+}

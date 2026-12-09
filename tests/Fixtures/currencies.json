@@ -1,0 +1,11 @@
+{
+    "data": {
+        "default": "USD",
+        "enabled": [
+            {
+                "code": "USD",
+                "label": "USD: US Dollar ($)"
+            }
+        ]
+    }
+}

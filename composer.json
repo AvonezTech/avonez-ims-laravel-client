@@ -1,11 +1,15 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
     "name": "avonez-tech/avonez-ims-laravel-client",
-    "description": "Avonez Ims Laravel Client",
+    "description": "A Laravel client for the Avonez IMS API: one typed ApiHelper per entity, for reading and writing a business inventory, sales, purchases and money from your own application.",
     "keywords": [
         "laravel",
         "avonez-tech",
-        "avonez-ims-laravel-client"
+        "avonez-ims-laravel-client",
+        "ims",
+        "inventory",
+        "api-client",
+        "sdk"
     ],
     "homepage": "https://github.com/avonez-tech/avonez-ims-laravel-client",
     "license": "MIT",
@@ -18,6 +22,9 @@
     ],
     "require": {
         "php": "^8.3",
+        "guzzlehttp/guzzle": "^7.9",
+        "illuminate/contracts": "^12.0||^13.0",
+        "illuminate/http": "^12.0||^13.0",
         "illuminate/support": "^12.0||^13.0"
     },
     "require-dev": {
@@ -90,7 +97,8 @@
                 "AvonezImsClient\\AvonezImsClient\\AvonezImsClientServiceProvider"
             ],
             "aliases": {
-                "AvonezImsClient": "AvonezImsClient\\AvonezImsClient\\Facades\\AvonezImsClient"
+                "AvonezImsClient": "AvonezImsClient\\AvonezImsClient\\Facades\\AvonezImsClient",
+                "Ims": "AvonezImsClient\\AvonezImsClient\\Facades\\Ims"
             }
         }
     },
