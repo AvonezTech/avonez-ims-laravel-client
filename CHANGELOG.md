@@ -1,6 +1,11 @@
 # Release Notes
 
-## [Unreleased](https://github.com/avonez-tech/avonez-laravel-ims-client/compare/v1.0.0...HEAD)
+## [Unreleased](https://github.com/avonez-tech/avonez-laravel-ims-client/compare/Namespace fix...HEAD)
+
+## [Namespace fix](https://github.com/avonez-tech/avonez-laravel-ims-client/compare/v1.0.0...Namespace fix) - 2026-12-09
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+**Full Changelog**: https://github.com/AvonezTech/avonez-laravel-ims-client/compare/v1.0.0...v1.0.1
 
 ## [v1.0.0](https://github.com/avonez-tech/avonez-laravel-ims-client/compare/...v1.0.0) - 2026-12-10
 
