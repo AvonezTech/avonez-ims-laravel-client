@@ -10,11 +10,11 @@ metadata:
 # Avonez Ims Laravel Client
 
 Use this skill when a Laravel application needs to read from or write to an
-Avonez IMS through the `avonez-tech/avonez-ims-laravel-client` package.
+Avonez IMS through the `avonez-tech/avonez-laravel-ims-client` package.
 
 ## Primary Goal
 
-- apply the `avonez-tech/avonez-ims-laravel-client` package's public API in the smallest correct way
+- apply the `avonez-tech/avonez-laravel-ims-client` package's public API in the smallest correct way
 
 ## Workflow
 
@@ -27,7 +27,7 @@ Avonez IMS through the `avonez-tech/avonez-ims-laravel-client` package.
 ### 2. Configure the connection
 
 ```bash
-composer require avonez-tech/avonez-ims-laravel-client
+composer require avonez-tech/avonez-laravel-ims-client
 php artisan vendor:publish --tag="avonez-ims-laravel-client-config"
 ```
 

@@ -3,11 +3,11 @@
 </div>
 
 <p align="center">
-    <a href="https://packagist.org/packages/avonez-tech/avonez-ims-laravel-client"><img src="https://img.shields.io/packagist/v/avonez-tech/avonez-ims-laravel-client.svg?style=flat-square" alt="Packagist"></a>
-    <a href="https://packagist.org/packages/avonez-tech/avonez-ims-laravel-client"><img src="https://img.shields.io/packagist/php-v/avonez-tech/avonez-ims-laravel-client.svg?style=flat-square" alt="PHP from Packagist"></a>
-    <a href="https://packagist.org/packages/avonez-tech/avonez-ims-laravel-client"><img src="https://badge.laravel.cloud/badge/avonez-tech/avonez-ims-laravel-client?style=flat" alt="Laravel versions"></a>
-    <a href="https://github.com/avonez-tech/avonez-ims-laravel-client/actions"><img alt="GitHub Workflow Status (main)" src="https://img.shields.io/github/actions/workflow/status/avonez-tech/avonez-ims-laravel-client/tests.yml?branch=main&label=Tests&style=flat-square"></a>
-    <a href="https://packagist.org/packages/avonez-tech/avonez-ims-laravel-client"><img src="https://img.shields.io/packagist/dt/avonez-tech/avonez-ims-laravel-client.svg?style=flat-square" alt="Total Downloads"></a>
+    <a href="https://packagist.org/packages/avonez-tech/avonez-laravel-ims-client"><img src="https://img.shields.io/packagist/v/avonez-tech/avonez-laravel-ims-client.svg?style=flat-square" alt="Packagist"></a>
+    <a href="https://packagist.org/packages/avonez-tech/avonez-laravel-ims-client"><img src="https://img.shields.io/packagist/php-v/avonez-tech/avonez-laravel-ims-client.svg?style=flat-square" alt="PHP from Packagist"></a>
+    <a href="https://packagist.org/packages/avonez-tech/avonez-laravel-ims-client"><img src="https://badge.laravel.cloud/badge/avonez-tech/avonez-laravel-ims-client?style=flat" alt="Laravel versions"></a>
+    <a href="https://github.com/avonez-tech/avonez-laravel-ims-client/actions"><img alt="GitHub Workflow Status (main)" src="https://img.shields.io/github/actions/workflow/status/avonez-tech/avonez-laravel-ims-client/tests.yml?branch=main&label=Tests&style=flat-square"></a>
+    <a href="https://packagist.org/packages/avonez-tech/avonez-laravel-ims-client"><img src="https://img.shields.io/packagist/dt/avonez-tech/avonez-laravel-ims-client.svg?style=flat-square" alt="Total Downloads"></a>
 </p>
 
 A Laravel client for the Avonez IMS API: one `ApiHelper` per entity, typed
@@ -36,7 +36,7 @@ $sale->warnings;          // what IMS had to say about recording it
 You can install the package via Composer:
 
 ```bash
-composer require avonez-tech/avonez-ims-laravel-client
+composer require avonez-tech/avonez-laravel-ims-client
 ```
 
 Publish the configuration file:

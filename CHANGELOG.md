@@ -1,10 +1,8 @@
 # Release Notes
 
-## [Unreleased](https://github.com/avonez-tech/avonez-ims-laravel-client/compare/Initial release...HEAD)
+## [Unreleased](https://github.com/avonez-tech/avonez-laravel-ims-client/compare/v1.0.0...HEAD)
 
-## [Initial release](https://github.com/avonez-tech/avonez-ims-laravel-client/compare/v1.0.0...Initial release) - 2026-12-09
-
-## [v1.0.0](https://github.com/avonez-tech/avonez-ims-laravel-client/compare/...v1.0.0) - 2026-12-10
+## [v1.0.0](https://github.com/avonez-tech/avonez-laravel-ims-client/compare/...v1.0.0) - 2026-12-10
 
 First release: a complete client for the Avonez IMS API.
 
