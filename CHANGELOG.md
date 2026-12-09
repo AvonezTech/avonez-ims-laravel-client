@@ -1,6 +1,8 @@
 # Release Notes
 
-## [Unreleased](https://github.com/avonez-tech/avonez-ims-laravel-client/compare/v1.0.0...1.x)
+## [Unreleased](https://github.com/avonez-tech/avonez-ims-laravel-client/compare/Initial release...HEAD)
+
+## [Initial release](https://github.com/avonez-tech/avonez-ims-laravel-client/compare/v1.0.0...Initial release) - 2026-12-09
 
 ## [v1.0.0](https://github.com/avonez-tech/avonez-ims-laravel-client/compare/...v1.0.0) - 2026-12-10
 
