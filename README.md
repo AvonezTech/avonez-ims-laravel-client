@@ -39,6 +39,12 @@ You can install the package via Composer:
 composer require avonez-tech/avonez-laravel-ims-client
 ```
 
+The client supports Guzzle 7.9+ and Guzzle 8. Guzzle 8 also requires a Laravel
+version that supports it; Laravel 12 and earlier Laravel 13 releases require
+Guzzle 7. If Composer reports that Guzzle is locked to an incompatible version,
+use `composer require avonez-tech/avonez-laravel-ims-client --with-all-dependencies`
+to allow compatible dependencies to update.
+
 Publish the configuration file:
 
 ```bash

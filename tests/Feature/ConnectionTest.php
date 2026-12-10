@@ -5,7 +5,35 @@ declare(strict_types=1);
 use AvonezImsClient\AvonezImsClient\Exceptions\ImsConfigurationException;
 use AvonezImsClient\AvonezImsClient\Http\ImsConnection;
 use AvonezImsClient\AvonezImsClient\Tests\TestCase;
+use GuzzleHttp\Promise\Create;
+use GuzzleHttp\Psr7\Response;
 use Illuminate\Support\Facades\Http;
+use Psr\Http\Message\RequestInterface;
+
+it('sends and receives JSON through the Guzzle transport', function (): void {
+    $request = null;
+    Http::globalMiddleware(function (callable $next) use (&$request): callable {
+        return function (RequestInterface $sentRequest, array $options) use (&$request) {
+            $request = $sentRequest;
+
+            return Create::promiseFor(new Response(201, ['Content-Type' => 'application/json'], '{"data":{"id":42}}'));
+        };
+    });
+
+    $response = ims()->connection()->post('categories', ['name' => 'Beverages']);
+
+    expect($response->status())->toBe(201)
+        ->and($response->data())->toBe(['id' => 42])
+        ->and($request)->not->toBeNull();
+
+    assert($request !== null);
+
+    expect($request->getMethod())->toBe('POST')
+        ->and((string) $request->getUri())->toBe(TestCase::URL.'/api/v1/categories')
+        ->and($request->getHeaderLine('Authorization'))->toBe('Bearer '.TestCase::TOKEN)
+        ->and(json_decode((string) $request->getBody(), true, flags: JSON_THROW_ON_ERROR))
+        ->toBe(['name' => 'Beverages']);
+});
 
 it('sends the key as a bearer token and asks for JSON', function (): void {
     fakeIms('me');

@@ -31,6 +31,9 @@ composer require avonez-tech/avonez-laravel-ims-client
 php artisan vendor:publish --tag="avonez-ims-laravel-client-config"
 ```
 
+- Guzzle 7.9+ and 8 are supported where the Laravel version permits them; if a
+  lock file prevents installation, add `--with-all-dependencies` to the require command
+
 ```dotenv
 IMS_URL=https://ims.test
 IMS_TOKEN=ims_your_api_key_here
